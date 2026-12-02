@@ -43,6 +43,7 @@ This kit runs in Claude Code cloud sessions, not on a laptop. Cloud sessions are
   creator's median views. `excludeTerms` drops recipe and workout reels. Skip cooking and gym reels when suggesting ideas.
 - Bhavika's own best reels: talking head with props (Coke comparison, 29K) and text-only "details in caption" (30K,
   1,170 comments). Reel ideas doc: https://claude.ai/artifact/FFG5QKyFHxan7yAXFB1FdL
+- Locked content mix (25 posts a month by format, with rules): `content-mix.md`. Follow it for any plan or calendar.
 - The original AI-niche example lives in `samples/niche.example.json`; the self-test and `npm run sample-report` use it.
 - Still to do with `/research-setup`: check `APIFY_TOKEN` is set in the environment (Step 3, cloud version),
   Step 5 voice (unless `voice.md` is already filled), Step 7 self-test.
