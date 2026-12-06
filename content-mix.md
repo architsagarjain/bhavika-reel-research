@@ -1,22 +1,42 @@
-# @fitwithbhavika content mix (locked 2026-12-02)
+# @fitwithbhavika content mix (locked 2026-12-06)
 
-25 posts a month, about 6 a week. Use this mix for every content plan, calendar and idea list.
+30 posts a month, about 7 a week. Use this mix for every content plan, calendar and idea list.
+The client-facing version is `deliverables/Bhavika Content Strategy.pdf`.
 
-| Format | Per month | Job | Notes |
-|---|---|---|---|
-| Super short reels (5-6s) | 6 | Reach and leads | Clip plus text, details in caption, comment keyword. Her most reliable format (3 reels over 50K, median 13.7K views). 1-2 can carry a motivational line instead of a pitch. |
-| Saveable reels (30-40s) | 4 | Value and saves | Real value only: rankings, this vs that, lists, numbers on screen. No stretched "STEAL MY BLUEPRINT" pitch reels (those got a median 3.4K). |
-| Long authority (60s+) | 4 | Trust and viral chances | Bold, against-the-grain first line with a prop or stance (alcohol 1.67M, Coke 117K). No soft explainers. |
-| Reaction videos | 5 | Reach | React to celebrity or viral diet claims; show a short clip, spend most of the time on her view. Her test got 591K. |
-| Client result stories | 2 | Turning followers into clients | Client photos with consent plus her voiceover. Organic only, never as a Meta ad (no before/after in weight-loss ads). |
-| Personal content | 2 | Connection | What I eat in a day, relatable POV, athlete backstory. |
-| Carousels | 2 | Saves for followers | One comment keyword each. |
+## Formats she already does (24 a month)
+
+| Format | Per month | Notes |
+|---|---|---|
+| Super short reels (5-6s) | 4 | Clip plus one line of text, details in caption, comment keyword. Her most reliable format for reach and DMs. |
+| Reaction videos | 4 | React to celebrity or viral diet claims; short clip, mostly her take. Her alcohol reaction got 591K. |
+| Saveable reels (30-40s) | 4 | Real value only: rankings, this vs that, quick tips. No stretched pitch reels. |
+| Long authority (60s+) | 4 | Bold, against-the-grain first line with a prop (alcohol 1.67M, Coke 117K). |
+| Carousels | 8 | About two a week, one comment keyword each. |
+
+## New formats we're adding (6 a month)
+
+| Format | Per month | Notes |
+|---|---|---|
+| Motivational reels | 2 | Short workout or walk clip with one line of text. No pitch. Separate from super short reels. |
+| Client result stories | 2 | Client's journey in her voiceover, with consent. Organic only, never a Meta ad. |
+| Personal content | 2 | What I eat in a day, day in her life, badminton story. |
+
+## Funnel
+
+Cold (10): super short, reactions, motivational. Warm (12): saveable reels, carousels.
+Hot (4): client stories, personal. Very hot (4): long authority.
+
+## Monthly workflow
+
+1. We send the monthly content plan. 2. We share reference reels every two weeks, plus anything trending as it comes up.
+3. Bhavika sends her shortlist. 4. We write draft scripts. 5. She records. 6. Editing together: we send the first cut,
+she gives changes, we finish it together. Then review what worked and plan the next month.
 
 ## Rules
 
 1. One call to action per post, only on super short reels, saveable reels and carousels. Reactions, personal posts and client stories end with no pitch, or at most "follow for more".
-2. Batch-film: 4 long authority reels plus 5 reactions is about 9 scripted videos a month, so film in 2 sittings.
-3. Review after 4 weeks and move posts toward what beats her average. If 2-3 of the first 5 reactions don't beat about 10K, move a couple back to super short reels.
+2. Batch-film: 4 long authority reels plus 4 reactions is about 8 scripted videos a month, so film in 1-2 sittings.
+3. Review after 4 weeks and move posts toward what beats her average. If most of the first reactions don't beat about 10K, move a couple back to super short reels.
 4. Her filming limits still apply: no cooking videos; gym only when sitting or for 1-2 posts.
 
 ## Evidence (pulled 2026-12-02)
