@@ -1,17 +1,18 @@
-# @fitwithbhavika content mix (locked 2026-12-06)
+# @fitwithbhavika content mix (locked 2026-12-12)
 
 30 posts a month, about 7 a week. Use this mix for every content plan, calendar and idea list.
-The client-facing version is `deliverables/Bhavika Content Strategy.pdf`.
+The client-facing version is `deliverables/Bhavika Content Strategy.pdf`; the week-by-week order is
+`deliverables/Bhavika Content Calendar.pdf` (weeks of 8, 7, 8, 7 posts, long authority on Tue and Fri).
 
 ## Formats she already does (24 a month)
 
 | Format | Per month | Notes |
 |---|---|---|
-| Super short reels (5-6s) | 4 | Clip plus one line of text, details in caption, comment keyword. Her most reliable format for reach and DMs. |
-| Reaction videos | 4 | React to celebrity or viral diet claims; short clip, mostly her take. Her alcohol reaction got 591K. |
-| Saveable reels (30-40s) | 4 | Real value only: rankings, this vs that, quick tips. No stretched pitch reels. |
-| Long authority (60s+) | 4 | Bold, against-the-grain first line with a prop (alcohol 1.67M, Coke 117K). |
-| Carousels | 8 | About two a week, one comment keyword each. |
+| Super short reels (5-6s) | 3 | Clip plus one line of text, details in caption, comment keyword. Her most reliable format for reach and DMs. |
+| Reaction videos | 3 | React to celebrity or viral diet claims; short clip, mostly her take. Her alcohol reaction got 591K. |
+| Saveable reels (30-40s) | 3 | Real value only: rankings, this vs that, quick tips. No stretched pitch reels. |
+| Long authority (60s+) | 8 | Two a week (Tue and Fri). Bold, against-the-grain first line with a prop (alcohol 1.67M, Coke 117K). |
+| Carousels | 7 | Two most weeks, one comment keyword each. |
 
 ## New formats we're adding (6 a month)
 
@@ -23,8 +24,8 @@ The client-facing version is `deliverables/Bhavika Content Strategy.pdf`.
 
 ## Funnel
 
-Cold (10): super short, reactions, motivational. Warm (12): saveable reels, carousels.
-Hot (4): client stories, personal. Very hot (4): long authority.
+Cold (8): super short, reactions, motivational. Warm (10): saveable reels, carousels.
+Hot (4): client stories, personal. Very hot (8): long authority.
 
 ## Monthly workflow
 
@@ -35,7 +36,7 @@ she gives changes, we finish it together. Then review what worked and plan the n
 ## Rules
 
 1. One call to action per post, only on super short reels, saveable reels and carousels. Reactions, personal posts and client stories end with no pitch, or at most "follow for more".
-2. Batch-film: 4 long authority reels plus 4 reactions is about 8 scripted videos a month, so film in 1-2 sittings.
+2. Batch-film: 8 long authority reels plus 3 reactions is about 11 scripted videos a month, so film in 2 sittings.
 3. Review after 4 weeks and move posts toward what beats her average. If most of the first reactions don't beat about 10K, move a couple back to super short reels.
 4. Her filming limits still apply: no cooking videos; gym only when sitting or for 1-2 posts.
 
