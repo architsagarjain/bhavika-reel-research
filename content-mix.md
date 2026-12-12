@@ -2,7 +2,8 @@
 
 30 posts a month, about 7 a week. Use this mix for every content plan, calendar and idea list.
 The client-facing version is `deliverables/Bhavika Content Strategy.pdf`; the week-by-week order is
-`deliverables/Bhavika Content Calendar.pdf` (weeks of 8, 7, 8, 7 posts, long authority on Tue and Fri).
+`deliverables/Bhavika Content Calendar.pdf`: one post a day from Day 1 to Day 30 by date of the month (not weekday),
+long authority every 3-4 days, Day 31 spare; in February, Days 29-30 become second posts in the last week.
 
 ## Formats she already does (24 a month)
 
@@ -11,7 +12,7 @@ The client-facing version is `deliverables/Bhavika Content Strategy.pdf`; the we
 | Super short reels (5-6s) | 3 | Clip plus one line of text, details in caption, comment keyword. Her most reliable format for reach and DMs. |
 | Reaction videos | 3 | React to celebrity or viral diet claims; short clip, mostly her take. Her alcohol reaction got 591K. |
 | Saveable reels (30-40s) | 3 | Real value only: rankings, this vs that, quick tips. No stretched pitch reels. |
-| Long authority (60s+) | 8 | Two a week (Tue and Fri). Bold, against-the-grain first line with a prop (alcohol 1.67M, Coke 117K). |
+| Long authority (60s+) | 8 | Every 3-4 days. Bold, against-the-grain first line with a prop (alcohol 1.67M, Coke 117K). |
 | Carousels | 7 | Two most weeks, one comment keyword each. |
 
 ## New formats we're adding (6 a month)
